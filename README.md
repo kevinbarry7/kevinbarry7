@@ -30,7 +30,7 @@ End-to-end analysis of 1,700+ personal cycling activities recorded on Strava fro
 
 **🔵 [Job Market NLP Project](https://github.com/kevinbarry7/ds-job-market-nlp.git)**
 
-
+API data collection, skill extraction, co-occurrence analysis, skills gap visualization
 
 ---
 
