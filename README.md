@@ -24,29 +24,17 @@ AWS (SageMaker, Glue, S3) · Jupyter · Git
 
 ## 📂 Featured Projects
 
-**🔵 [Strava Data Analysis over 12 years of Cycling data](https://github.com/kevinbarry7/strava.git)**
+**🔵 [12 Years of Cycling: A Personal Data Science Story](https://github.com/kevinbarry7/strava)**
 
-12 years of personal cycling data analysis — fitness progression, training load modeling, and ride classification using Python, pandas, and scikit-learn.
-
-**🔵 [Customer Churn Prediction](https://github.com/kevinbarry7/ml_bookcamp)**
-
-End-to-end binary classification model predicting telecom customer churn using logistic regression and decision trees. Includes feature engineering, EDA, and model evaluation.
-
-**🔵 [Car Price Prediction](https://github.com/kevinbarry7/ml_bookcamp)**
-
-Regression model for used car price estimation. Covers data cleaning, encoding, regularization, and RMSE-based evaluation.
-
-**🔵 [Bike Share Demand Forecasting (AWS)](https://github.com/kevinbarry7/Bike_share_demand_AWS_Gluon)**
-
-Demand prediction using AWS AutoGluon. Explored feature engineering impact on model performance across multiple submission iterations.
+End-to-end analysis of 1,700+ personal cycling activities recorded on Strava from 2014–2026. Covers data cleaning and feature engineering on real-world messy data, fitness progression analysis, training load modeling using the CTL/ATL/TSB Performance Manager framework, and ride classification using K-Means clustering. Built with Python, pandas, matplotlib, seaborn, and scikit-learn.
 
 ---
 
 ## 🎯 Current Focus
 
+- Building end-to-end data science projects on real-world personal datasets
 - Deepening applied ML skills via *Hands-On Machine Learning* (Géron) and *Python for Data Analysis*
-- Building end-to-end project portfolio with clean, reproducible notebooks
-- Exploring NLP and time-series modeling
+- Exploring time-series modeling and unsupervised learning
 
 ---
 
