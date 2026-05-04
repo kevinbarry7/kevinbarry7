@@ -28,6 +28,10 @@ AWS (SageMaker, Glue, S3) · Jupyter · Git
 
 End-to-end analysis of 1,700+ personal cycling activities recorded on Strava from 2014–2026. Covers data cleaning and feature engineering on real-world messy data, fitness progression analysis, training load modeling using the CTL/ATL/TSB Performance Manager framework, and ride classification using K-Means clustering. Built with Python, pandas, matplotlib, seaborn, and scikit-learn.
 
+**🔵 [Job Market NLP Project](https://github.com/kevinbarry7/ds-job-market-nlp.git)**
+
+
+
 ---
 
 ## 🎯 Current Focus
