@@ -24,6 +24,10 @@ AWS (SageMaker, Glue, S3) · Jupyter · Git
 
 ## 📂 Featured Projects
 
+**🔵 [Strava Data Analysis over 12 years of Cycling data](https://github.com/kevinbarry7/strava.git)**
+
+12 years of personal cycling data analysis — fitness progression, training load modeling, and ride classification using Python, pandas, and scikit-learn.
+
 **🔵 [Customer Churn Prediction](https://github.com/kevinbarry7/ml_bookcamp)**
 
 End-to-end binary classification model predicting telecom customer churn using logistic regression and decision trees. Includes feature engineering, EDA, and model evaluation.
